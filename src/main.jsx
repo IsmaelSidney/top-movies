@@ -10,7 +10,7 @@ import Search from './pages/Search';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/top-movies">
       <Routes>
         <Route element={<App />}>
           <Route path='/' element={<Home />} />
